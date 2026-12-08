@@ -187,6 +187,13 @@ export const results: Season[] = [
         position: '3rd',
         videoUrl: 'https://www.youtube.com/watch?v=26LbhRGSuvU'
       },
+      {
+        eventName: 'Spokes Autocross #11',
+        date: '12/5/2026',
+        class: 'DS',
+        car: 'Audi S3',
+        position: '5th'
+      },
     ]
   },
   {
